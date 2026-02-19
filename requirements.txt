@@ -1,0 +1,4 @@
+Node.js >= 18.0
+npm >= 9.0
+MongoDB (Atlas free tier or local)
+OpenAI API key (optional - AI features work offline without it)

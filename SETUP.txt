@@ -1,0 +1,34 @@
+ResumeAI - Setup Guide
+======================
+
+1. Install Node.js (v18 or later) from https://nodejs.org
+
+2. Install dependencies:
+
+   cd server
+   npm install
+
+   cd ../client
+   npm install
+
+3. Create server/.env file with:
+
+   PORT=5000
+   NODE_ENV=development
+   MONGODB_URI=your-mongodb-connection-string
+   JWT_SECRET=any-random-secret-string
+   JWT_EXPIRES_IN=7d
+   OPENAI_API_KEY=your-openai-key (optional)
+   CORS_ORIGIN=http://localhost:5173
+
+4. Create client/.env file with:
+
+   VITE_API_URL=http://localhost:5000/api
+   VITE_APP_NAME=ResumeAI
+
+5. Start the servers:
+
+   Terminal 1:  cd server && npm run dev
+   Terminal 2:  cd client && npm run dev
+
+6. Open http://localhost:5173 in your browser
